@@ -1,4 +1,4 @@
-"""Sanity checks on the sizing model: run  pytest  from the project folder."""
+"""Sanity checks on the sizing model. Run pytest from the project folder."""
 import sys
 from pathlib import Path
 

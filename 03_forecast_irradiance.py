@@ -1,16 +1,10 @@
-"""Step 3: forecast tomorrow's sunshine from today's weather, and be honest about how well it works.
+"""Step 3: forecast tomorrow's solar energy from today's weather.
 
-A mission planner wants to know tonight whether tomorrow will charge the batteries.
-The models predict tomorrow's daily solar energy (kWh/m^2) from today's and yesterday's
-measurements. Every model is compared with two simple baselines:
-  - persistence: tomorrow will be like today,
-  - climatology: tomorrow will be like the average of that date in past years.
-A model is only useful if it beats both.
+Predicts tomorrow's daily solar energy (kWh/m^2) from today's and yesterday's data.
+Every model is compared with persistence (tomorrow = today) and climatology (the average
+for that date). Data are split by time: train 2001-2018, tune 2019-2020, test 2021-2024.
 
-Data are split by time, never shuffled: train 2001-2018, tune 2019-2020, test 2021-2024.
-Shuffling would let the model "see the future" through neighbouring days.
-
-Run:  python 03_forecast_irradiance.py   (after 01_download_power.py)
+Run: python 03_forecast_irradiance.py   (after 01_download_power.py)
 """
 import json
 

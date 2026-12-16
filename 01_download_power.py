@@ -1,7 +1,8 @@
 """Step 1: download 24 years of daily sunshine and weather for the site from NASA POWER.
 
-No account needed: POWER's API is open. One request returns every day for all parameters.
-Run:  python 01_download_power.py
+No account needed. One request returns every day for all parameters.
+
+Run: python 01_download_power.py
 """
 import sys
 

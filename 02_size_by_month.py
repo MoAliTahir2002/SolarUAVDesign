@@ -1,12 +1,10 @@
-"""Step 2: how big must a solar UAV be to fly day and night, month by month?
+"""Step 2: size the solar UAV for each month.
 
-1. For each month, the design day is the 20th-percentile sunshine day at the site (the
-   aircraft must keep flying on about 4 days in 5) with the month's longest night.
-2. GPkit finds the lightest aircraft for each design day, or proves none exists.
-3. The aircraft sized for June is then flown, on paper, through every real day of the
-   record to see on what share of days each month it could stay up for 24 hours.
+Each month's design day is its 20th-percentile sunshine with its longest night. GPkit finds
+the lightest aircraft for each design day or shows that none exists. The aircraft sized for
+June is then checked against every real day in the record.
 
-Run:  python 02_size_by_month.py   (after 01_download_power.py)
+Run: python 02_size_by_month.py   (after 01_download_power.py)
 """
 import json
 

@@ -1,0 +1,47 @@
+{
+  "design_month": "Jun",
+  "design": {
+    "mass_kg": 6.913,
+    "span_m": 8.056,
+    "wing_area_m2": 2.163,
+    "speed_ms": 10.0,
+    "power_w": 43.622,
+    "battery_kg": 1.801,
+    "cell_area_m2": 1.731,
+    "aspect_ratio": 30.0,
+    "cl": 0.57,
+    "cd": 0.024
+  },
+  "feasible_months": [
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+  ],
+  "availability_pct": {
+    "Jan": 0.0,
+    "Feb": 0.0,
+    "Mar": 0.0,
+    "Apr": 0.0,
+    "May": 0.0,
+    "Jun": 78.8,
+    "Jul": 28.1,
+    "Aug": 0.0,
+    "Sep": 0.0,
+    "Oct": 0.0,
+    "Nov": 0.0,
+    "Dec": 0.0
+  },
+  "mass_sensitivity_pct_per_pct": {
+    "minimum speed": 8.45,
+    "solar cell efficiency": -3.67,
+    "sunshine per day": -3.67,
+    "propulsion efficiency": -3.59,
+    "zero-lift drag": 3.01,
+    "air density": 2.43,
+    "battery efficiency": -1.85,
+    "night length": 1.85,
+    "structure mass per m\u00b2": 0.81,
+    "avionics power": 0.66
+  }
+}

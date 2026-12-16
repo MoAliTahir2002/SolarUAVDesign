@@ -1,0 +1,51 @@
+{
+  "best_model": "Random forest",
+  "test_period": "2021-2024",
+  "results": [
+    {
+      "model": "Random forest",
+      "valid_mae": 0.6847,
+      "mae": 0.6716,
+      "rmse": 0.9191,
+      "r2": 0.794,
+      "skill_vs_climatology_pct": 9.3899,
+      "skill_vs_persistence_pct": 16.9628
+    },
+    {
+      "model": "Neural network (MLP)",
+      "valid_mae": 0.696,
+      "mae": 0.6752,
+      "rmse": 0.9302,
+      "r2": 0.789,
+      "skill_vs_climatology_pct": 8.9038,
+      "skill_vs_persistence_pct": 16.5173
+    },
+    {
+      "model": "Linear (ridge)",
+      "valid_mae": 0.7122,
+      "mae": 0.6866,
+      "rmse": 0.929,
+      "r2": 0.7895,
+      "skill_vs_climatology_pct": 7.3649,
+      "skill_vs_persistence_pct": 15.107
+    },
+    {
+      "model": "Climatology (baseline)",
+      "valid_mae": 0.7958,
+      "mae": 0.7412,
+      "rmse": 1.0194,
+      "r2": 0.7465,
+      "skill_vs_climatology_pct": 0.0,
+      "skill_vs_persistence_pct": 8.3577
+    },
+    {
+      "model": "Persistence (baseline)",
+      "valid_mae": 0.8212,
+      "mae": 0.8088,
+      "rmse": 1.138,
+      "r2": 0.6841,
+      "skill_vs_climatology_pct": -9.1199,
+      "skill_vs_persistence_pct": 0.0
+    }
+  ]
+}

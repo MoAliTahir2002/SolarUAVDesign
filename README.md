@@ -97,7 +97,7 @@ pytest
 
 ## Project history
 
-The first version (July 2025) was two Google Colab notebooks I built during the UKSEDS x AI Vision programme. They are kept unchanged in [`original_2025/`](original_2025/). Going back over them in December 2026 showed these problems.
+The first version (July 2025) was two Google Colab notebooks I built during the UKSEDS x AI Vision programme. They are kept unchanged in [`original_2025/`](original_2025/). Going back over them later showed these problems.
 
 - The neural network was trained on about 24 days (one June at one location). The test days were also used to decide when to stop training, so the test score was optimistic.
 - It predicted a day's sunshine from that same day's weather, so it wasn't really a forecast.
@@ -106,7 +106,7 @@ The first version (July 2025) was two Google Colab notebooks I built during the 
 - The PCA anomaly detection flagged samples above a threshold, but nothing checked whether they were real faults. GPS position was an input, so an "anomaly" could just be the drone being somewhere new.
 - The input files lived in the Colab session and were lost when it closed.
 
-Version 2 (December 2026) uses 24 years of data with a time-based split and baselines. It adds a full aircraft sizing model with sensitivities and the availability check. The 2025 anomaly detection notebook is kept for reference but wasn't rebuilt.
+Version 2 uses 24 years of data with a time-based split and baselines. It adds a full aircraft sizing model with sensitivities and the availability check. The 2025 anomaly detection notebook is kept for reference but wasn't rebuilt.
 
 ## Limitations
 

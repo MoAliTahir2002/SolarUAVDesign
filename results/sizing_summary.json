@@ -37,7 +37,7 @@
     "solar cell efficiency": -3.67,
     "sunshine per day": -3.67,
     "propulsion efficiency": -3.59,
-    "zero-lift drag": 3.01,
+    "zero lift drag": 3.01,
     "air density": 2.43,
     "battery efficiency": -1.85,
     "night length": 1.85,

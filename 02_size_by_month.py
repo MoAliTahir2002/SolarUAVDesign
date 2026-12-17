@@ -1,11 +1,12 @@
 """Step 2: size the solar UAV for each month.
 
-Each month's design day is its 20th-percentile sunshine with its longest night. GPkit finds
+Each month's design day is its 20th percentile sunshine with its longest night. GPkit finds
 the lightest aircraft for each design day or shows that none exists. The aircraft sized for
 June is then checked against every real day in the record.
 
 Run: python 02_size_by_month.py   (after 01_download_power.py)
 """
+import calendar
 import json
 
 import numpy as np
@@ -69,19 +70,19 @@ def main():
            title=f"Solar UAV mass needed to fly day and night, {config.LATITUDE:.0f}°N")
     fig.tight_layout(); fig.savefig(config.RESULTS_DIR / "mass_by_month.png"); plt.close(fig)
 
-    # Chart 2: availability of the June-sized aircraft
+    # Chart 2: availability of the aircraft sized for June
     fig, ax = plt.subplots(figsize=(8, 4.5))
     ax.bar(avail.index, avail.values, color=BLUE, width=0.6)
     ax.set_xticks(range(1, 13), MONTHS); ax.set_ylim(0, 100)
     ax.grid(axis="x", visible=False)
     ax.set(ylabel="Days it could fly 24 h (%)",
-           title=f"The {MONTHS[config.DESIGN_MONTH - 1]}-sized aircraft ({base['mass_kg']:.1f} kg, "
-                 f"{base['span_m']:.1f} m span) across {config.START_YEAR}-{config.END_YEAR}")
+           title=f"The aircraft sized for {calendar.month_name[config.DESIGN_MONTH]} ({base['mass_kg']:.1f} kg, "
+                 f"{base['span_m']:.1f} m span), {config.START_YEAR} to {config.END_YEAR}")
     fig.tight_layout(); fig.savefig(config.RESULTS_DIR / "availability_by_month.png"); plt.close(fig)
 
     # Chart 3: which assumptions drive the mass (GP sensitivities, design month)
     labels = {"V_min": "minimum speed", "eta_cells": "solar cell efficiency", "H": "sunshine per day",
-              "eta_prop": "propulsion efficiency", "CD0": "zero-lift drag", "e_batt": "battery energy per kg",
+              "eta_prop": "propulsion efficiency", "CD0": "zero lift drag", "e_batt": "battery energy per kg",
               "m_pay": "payload mass", "k_area": "structure mass per m²", "t_night": "night length",
               "P_av": "avionics power", "eta_batt": "battery efficiency", "rho": "air density",
               "k_cells": "solar cell mass per m²", "e": "span efficiency", "k_span": "spar mass per m"}
@@ -100,7 +101,7 @@ def main():
                "availability_pct": {MONTHS[m - 1]: round(float(v), 1) for m, v in avail.items()},
                "mass_sensitivity_pct_per_pct": {k: round(float(v), 2) for k, v in s.sort_values(key=abs, ascending=False).items()}}
     (config.RESULTS_DIR / "sizing_summary.json").write_text(json.dumps(summary, indent=2))
-    print("\nJune-sized aircraft, share of days it could fly 24 h:",
+    print("\nAircraft sized for June, share of days it could fly 24 h:",
           {MONTHS[m - 1]: f"{v:.0f}%" for m, v in avail.items()})
 
 

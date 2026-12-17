@@ -27,8 +27,8 @@ def test_uk_midwinter_is_impossible():
 
 def test_better_solar_cells_reduce_mass():
     _, sens = size_uav(5.0, 7.5)
-    assert sens["eta_cells"] < 0          # more efficient cells -> lighter aircraft
-    assert sens["m_pay"] > 0              # heavier payload -> heavier aircraft
+    assert sens["eta_cells"] < 0          # more efficient cells give a lighter aircraft
+    assert sens["m_pay"] > 0              # a heavier payload gives a heavier aircraft
 
 
 def test_lift_equals_weight():

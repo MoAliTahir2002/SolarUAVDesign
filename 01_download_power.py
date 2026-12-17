@@ -17,7 +17,7 @@ URL = "https://power.larc.nasa.gov/api/temporal/daily/point"
 def main():
     params = {
         "parameters": ",".join(config.POWER_PARAMETERS),
-        "community": "RE",                     # renewable-energy units: irradiance in kWh/m^2/day
+        "community": "RE",                     # renewable energy units: irradiance in kWh/m^2/day
         "latitude": config.LATITUDE, "longitude": config.LONGITUDE,
         "start": f"{config.START_YEAR}0101", "end": f"{config.END_YEAR}1231",
         "format": "JSON",

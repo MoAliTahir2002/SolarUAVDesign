@@ -18,7 +18,7 @@ POWER_PARAMETERS = ["ALLSKY_SFC_SW_DWN", "CLRSKY_SFC_SW_DWN", "ALLSKY_KT", "CLOU
 POWER_FILE = DATA_DIR / f"power_daily_{SITE_NAME}_{START_YEAR}_{END_YEAR}.csv"
 
 # Sizing: the aircraft must keep flying on this share of days in its design month
-DESIGN_DAY_PERCENTILE = 20          # 20th-percentile sunshine = flies on about 4 days in 5
+DESIGN_DAY_PERCENTILE = 20          # 20th percentile sunshine = flies on about 4 days in 5
 DESIGN_MONTH = 6                    # size the aircraft for June, then test it in every month
 
 # Forecast: train on early years, tune on the middle, test on the most recent (never shuffled)

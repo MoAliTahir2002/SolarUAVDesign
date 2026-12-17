@@ -2,7 +2,8 @@
 
 Predicts tomorrow's daily solar energy (kWh/m^2) from today's and yesterday's data.
 Every model is compared with persistence (tomorrow = today) and climatology (the average
-for that date). Data are split by time: train 2001-2018, tune 2019-2020, test 2021-2024.
+for that date). Data are split by time: train on 2001 to 2018, tune on 2019 to 2020, test on
+2021 to 2024.
 
 Run: python 03_forecast_irradiance.py   (after 01_download_power.py)
 """
